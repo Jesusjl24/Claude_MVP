@@ -1,0 +1,245 @@
+/*
+   Custom Styles for AI Tech Stack Advisor
+
+   Tailwind handles most styling, but we add custom touches here.
+*/
+
+/* Smooth scrolling for better UX */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Apply fade-in to results */
+#resultsSection > * {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Stagger animations for list items */
+#resultsSection .stagger-item {
+    animation: slideIn 0.5s ease-out;
+}
+
+#resultsSection .stagger-item:nth-child(1) { animation-delay: 0.1s; }
+#resultsSection .stagger-item:nth-child(2) { animation-delay: 0.2s; }
+#resultsSection .stagger-item:nth-child(3) { animation-delay: 0.3s; }
+#resultsSection .stagger-item:nth-child(4) { animation-delay: 0.4s; }
+#resultsSection .stagger-item:nth-child(5) { animation-delay: 0.5s; }
+
+/* Loading spinner pulse */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom focus styles for better accessibility */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+    outline: none;
+}
+
+/* Form validation styles */
+input:invalid:not(:placeholder-shown),
+select:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+    border-color: #ef4444;
+}
+
+input:valid:not(:placeholder-shown),
+select:valid:not(:placeholder-shown),
+textarea:valid:not(:placeholder-shown) {
+    border-color: #10b981;
+}
+
+/* Tool card hover effect */
+.tool-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Resource link styling */
+.resource-link {
+    transition: all 0.2s ease;
+}
+
+.resource-link:hover {
+    transform: translateX(5px);
+}
+
+/* Cost breakdown styling */
+.cost-item {
+    border-left: 4px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.cost-item:hover {
+    border-left-color: #3b82f6;
+}
+
+/* Badge styles for different pricing tiers */
+.badge-free {
+    background-color: #10b981;
+    color: white;
+}
+
+.badge-starter {
+    background-color: #f59e0b;
+    color: white;
+}
+
+.badge-pro {
+    background-color: #8b5cf6;
+    color: white;
+}
+
+/* Difficulty badges for learning resources */
+.badge-beginner {
+    background-color: #10b981;
+    color: white;
+}
+
+.badge-intermediate {
+    background-color: #f59e0b;
+    color: white;
+}
+
+.badge-advanced {
+    background-color: #ef4444;
+    color: white;
+}
+
+/* Print styles (for when users want to save recommendations) */
+@media print {
+    header,
+    footer,
+    #inputSection,
+    #loadingSection {
+        display: none;
+    }
+
+    #resultsSection {
+        display: block !important;
+    }
+
+    body {
+        background: white;
+    }
+}
+
+/* Mobile responsiveness improvements */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Success/Error message styles */
+.alert-success {
+    background-color: #d1fae5;
+    border-left: 4px solid #10b981;
+    color: #065f46;
+}
+
+.alert-error {
+    background-color: #fee2e2;
+    border-left: 4px solid #ef4444;
+    color: #991b1b;
+}
+
+.alert-warning {
+    background-color: #fef3c7;
+    border-left: 4px solid #f59e0b;
+    color: #92400e;
+}
+
+/* Tooltip styles */
+.tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip .tooltip-text {
+    visibility: hidden;
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+.tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

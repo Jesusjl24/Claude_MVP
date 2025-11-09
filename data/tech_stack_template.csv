@@ -1,0 +1,17 @@
+name,category,pricing_free,pricing_starter,pricing_pro,use_cases,learning_curve,integration_capabilities,best_for
+Lovable,Vibe Coding AI,Limited,Free,$20/month,"Full-stack apps, React apps, Quick prototypes",Medium,"APIs, Supabase, Stripe",Beginners who want full apps fast
+Bolt.new,Vibe Coding AI,Limited,Free,$20/month,"Frontend apps, Landing pages, Simple web apps",Easy,"Any frontend framework, APIs",Non-coders building simple sites
+v0 by Vercel,Vibe Coding AI,Limited,Free,$20/month,"UI components, React/Next.js, Design systems",Medium,"Next.js, Vercel, shadcn/ui",Frontend developers needing UI components
+Cursor,Vibe Coding AI,Free,Free,$20/month,"Any codebase, Professional dev, Custom logic",Medium-High,"All languages, Git, any IDE",Developers who code but want AI assistance
+Replit Agent,Vibe Coding AI,Limited,Free,$25/month,"Full-stack apps, APIs, Automation scripts",Easy,"Multiple languages, packages, deployments",Beginners learning to code with AI
+Bubble,No-Code Platform,Free,$29/month,$129/month,"Web apps, SaaS, Marketplaces, CRMs",Medium-High,"APIs, Plugins, Database",Non-coders building complex web apps
+Webflow,No-Code Platform,Free,$14/month,$39/month,"Websites, Landing pages, Blogs, Portfolios",Medium,"CMS, E-commerce, Custom code",Designers building marketing sites
+FlutterFlow,No-Code Platform,Free,$30/month,$70/month,"Mobile apps, Cross-platform, Firebase apps",Medium,"Firebase, Supabase, REST APIs",Building iOS/Android apps visually
+Adalo,No-Code Platform,Free,$45/month,$65/month,"Mobile apps, Simple databases, MVP apps",Easy,"APIs, Databases, Payments",Quick mobile app MVPs
+Zapier,Automation,Free,$20/month,$50/month,"Workflow automation, Connecting apps, Triggers",Easy,"5000+ app integrations, Webhooks",Automating repetitive tasks between apps
+Make.com,Automation,Free,$9/month,$16/month,"Complex workflows, Visual automation, Data processing",Medium,"1000+ apps, HTTP, Webhooks, JSON",Visual workflow automation at scale
+n8n,Automation,Free (self-hosted),$20/month,$50/month,"Custom workflows, Self-hosted automation, Developer-friendly",Medium-High,"400+ integrations, Code, Webhooks",Developers wanting control over automation
+Gumloop,Automation,Free,$20/month,$99/month,"AI workflows, Document processing, No-code AI",Easy,"AI models, APIs, Documents, Sheets",Building AI-powered automation flows
+Supabase,Database + Backend,Free,$25/month,$599/month,"PostgreSQL, Auth, Storage, Realtime",Medium,"REST API, GraphQL, Client libraries",Full backend with database and auth
+Firebase,Database + Backend,Free,Pay-as-you-go,Pay-as-you-go,"NoSQL, Auth, Hosting, Cloud functions",Medium,"Google ecosystem, Mobile SDKs",Mobile apps needing backend quickly
+Airtable,Database + Spreadsheet,Free,$20/month,$45/month,"Databases, CRM, Project management, Spreadsheets",Easy,"APIs, Automations, Forms, Views",Structured data with spreadsheet interface

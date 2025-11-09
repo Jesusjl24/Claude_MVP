@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tech Stack Advisor - Build Your MVP</title>
+
+    <!-- Tailwind CSS CDN for beautiful styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-3xl font-bold">🤖 AI Tech Stack Advisor</h1>
+                    <p class="text-blue-100 mt-1">Get personalized recommendations to build your MVP</p>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <span class="bg-white/20 px-3 py-1 rounded-full text-sm">Powered by AI Agents</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+
+        <!-- Input Section (Visible by default) -->
+        <div id="inputSection" class="space-y-6">
+
+            <!-- Introduction Card -->
+            <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                <h2 class="text-2xl font-bold text-gray-800 mb-3">
+                    <i class="fas fa-lightbulb text-yellow-500"></i>
+                    How it works
+                </h2>
+                <div class="grid md:grid-cols-4 gap-4 text-center">
+                    <div>
+                        <div class="text-3xl mb-2">📝</div>
+                        <p class="text-sm text-gray-600">Tell us your skill level</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-2">💡</div>
+                        <p class="text-sm text-gray-600">Describe your idea</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-2">🤖</div>
+                        <p class="text-sm text-gray-600">AI agents analyze</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-2">🎯</div>
+                        <p class="text-sm text-gray-600">Get your roadmap</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skill Assessment Form -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-chart-line text-green-500"></i>
+                    Step 1: Quick Skill Assessment
+                </h2>
+
+                <form id="assessmentForm" class="space-y-4">
+
+                    <!-- Programming Experience -->
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            Programming Experience
+                        </label>
+                        <select name="programming_experience" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">Select your level...</option>
+                            <option value="beginner">Beginner - Little to no coding experience</option>
+                            <option value="intermediate">Intermediate - Some coding experience</option>
+                            <option value="advanced">Advanced - Professional developer</option>
+                        </select>
+                    </div>
+
+                    <!-- Web Dev Experience -->
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            Web Development Experience
+                        </label>
+                        <select name="web_dev_experience" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">Select...</option>
+                            <option value="none">None - Never built a website</option>
+                            <option value="some">Some - Built basic sites before</option>
+                            <option value="experienced">Experienced - Built complex web apps</option>
+                        </select>
+                    </div>
+
+                    <!-- Budget -->
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            Monthly Budget for Tools
+                        </label>
+                        <select name="budget_comfort" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">Select budget...</option>
+                            <option value="free-only">Free only - No budget for paid tools</option>
+                            <option value="low-budget">Low budget - Up to $50/month</option>
+                            <option value="flexible">Flexible - Can invest in quality tools</option>
+                        </select>
+                    </div>
+
+                    <!-- Timeline -->
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            How quickly do you want to build?
+                        </label>
+                        <select name="time_to_build" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">Select timeline...</option>
+                            <option value="1-week">1 week - Need it ASAP</option>
+                            <option value="1-month">1 month - Reasonable timeline</option>
+                            <option value="3-months">3 months - Can take time to learn</option>
+                        </select>
+                    </div>
+
+                    <!-- Learning Preference -->
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            Learning Preference
+                        </label>
+                        <select name="learning_preference" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">How do you like to learn?</option>
+                            <option value="video-tutorials">Video Tutorials - YouTube, courses</option>
+                            <option value="documentation">Documentation - Reading official docs</option>
+                            <option value="hands-on">Hands-on - Learning by building</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Product Idea Form -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-rocket text-purple-500"></i>
+                    Step 2: Describe Your Product Idea
+                </h2>
+
+                <form id="ideaForm">
+                    <!-- Target Platform -->
+                    <div class="mb-4">
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            Target Platform
+                        </label>
+                        <div class="flex gap-4">
+                            <label class="flex items-center cursor-pointer">
+                                <input type="radio" name="target_platform" value="web" checked
+                                       class="w-4 h-4 text-blue-600">
+                                <span class="ml-2">Web</span>
+                            </label>
+                            <label class="flex items-center cursor-pointer">
+                                <input type="radio" name="target_platform" value="mobile"
+                                       class="w-4 h-4 text-blue-600">
+                                <span class="ml-2">Mobile</span>
+                            </label>
+                            <label class="flex items-center cursor-pointer">
+                                <input type="radio" name="target_platform" value="both"
+                                       class="w-4 h-4 text-blue-600">
+                                <span class="ml-2">Both</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Product Description -->
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">
+                            What do you want to build? Be specific!
+                        </label>
+                        <textarea
+                            name="description"
+                            required
+                            rows="6"
+                            placeholder="Example: I want to build a food delivery app where users can browse local restaurants, place orders, and track delivery in real-time. I need user authentication, a restaurant dashboard, and payment integration."
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
+                        ></textarea>
+                        <p class="text-xs text-gray-500 mt-2">
+                            💡 Tip: Include key features, user types, and any special requirements
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center">
+                <button
+                    id="submitBtn"
+                    class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-12 rounded-lg shadow-lg transform transition hover:scale-105 focus:outline-none focus:ring-4 focus:ring-blue-300"
+                >
+                    <i class="fas fa-magic mr-2"></i>
+                    Generate My Tech Stack Recommendation
+                </button>
+            </div>
+        </div>
+
+        <!-- Loading Section (Hidden by default) -->
+        <div id="loadingSection" class="hidden">
+            <div class="bg-white rounded-lg shadow-md p-12 text-center">
+                <div class="mb-6">
+                    <div class="inline-block animate-spin rounded-full h-16 w-16 border-b-4 border-blue-600"></div>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                    🤖 AI Agents Are Working Their Magic...
+                </h3>
+                <p class="text-gray-600 mb-6">This may take 30-60 seconds</p>
+
+                <div class="max-w-md mx-auto space-y-3 text-left">
+                    <div class="flex items-center text-sm text-gray-700">
+                        <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-database text-blue-600"></i>
+                        </div>
+                        <span>Directory Agent is finding relevant tools...</span>
+                    </div>
+                    <div class="flex items-center text-sm text-gray-700">
+                        <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-drafting-compass text-purple-600"></i>
+                        </div>
+                        <span>Architect Agent is designing your strategy...</span>
+                    </div>
+                    <div class="flex items-center text-sm text-gray-700">
+                        <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-graduation-cap text-green-600"></i>
+                        </div>
+                        <span>Learning Agent is curating tutorials...</span>
+                    </div>
+                    <div class="flex items-center text-sm text-gray-700">
+                        <div class="w-8 h-8 rounded-full bg-yellow-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-calculator text-yellow-600"></i>
+                        </div>
+                        <span>Cost Agent is calculating expenses...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Section (Hidden by default) -->
+        <div id="resultsSection" class="hidden space-y-6">
+            <!-- Results content will be dynamically inserted here -->
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">
+                Built with <i class="fas fa-heart text-red-500"></i> using FastAPI, Claude AI, and Tailwind CSS
+            </p>
+            <p class="text-gray-500 text-sm mt-2">
+                AI Tech Stack Advisor v1.0 | Open Source Project
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>
